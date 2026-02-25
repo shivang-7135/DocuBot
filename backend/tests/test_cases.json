@@ -1,0 +1,90 @@
+[
+  {
+    "question": "What are the key recommendations from Citi's multi-asset report?",
+    "keywords": ["equity", "bond", "allocation", "recommendation", "multi-asset"]
+  },
+  {
+    "question": "What are our historical recommendations on technology stocks?",
+    "keywords": ["historical", "internal", "technology", "recommendation"]
+  },
+  {
+    "question": "What are the equity recommendations in the Citi multi-asset report?",
+    "keywords": ["equity", "stock", "sector", "recommendation", "market"]
+  },
+  {
+    "question": "What sectors does Citi recommend for equity investment?",
+    "keywords": ["sector", "technology", "financial", "healthcare", "recommendation"]
+  },
+  {
+    "question": "What are Citi's fixed income or bond recommendations?",
+    "keywords": ["fixed income", "bond", "yield", "credit", "duration"]
+  },
+  {
+    "question": "What is Citi's outlook on bond yields and interest rates?",
+    "keywords": ["yield", "interest rate", "outlook", "bond"]
+  },
+  {
+    "question": "What is Citi's recommended multi-asset portfolio allocation?",
+    "keywords": ["allocation", "portfolio", "multi-asset", "diversification", "equity", "bond"]
+  },
+  {
+    "question": "What are the key risks mentioned in Citi's multi-asset outlook?",
+    "keywords": ["risk", "volatility", "uncertainty", "concern", "outlook"]
+  },
+  {
+    "question": "What is Citi's short-term market outlook for the next quarter?",
+    "keywords": ["short-term", "quarter", "outlook", "near-term"]
+  },
+  {
+    "question": "What are Citi's long-term strategic investment recommendations?",
+    "keywords": ["long-term", "strategic", "investment", "outlook", "forecast"]
+  },
+  {
+    "question": "Which geographic regions does Citi favor for investment?",
+    "keywords": ["region", "geographic", "us", "europe", "asia", "emerging", "developed"]
+  },
+  {
+    "question": "What is Citi's macroeconomic outlook and how does it affect their recommendations?",
+    "keywords": ["economic", "economy", "gdp", "growth", "inflation", "monetary", "fiscal"]
+  },
+  {
+    "question": "What are the expected returns or performance targets mentioned by Citi?",
+    "keywords": ["return", "target", "performance", "expect", "forecast"]
+  },
+  {
+    "question": "What is our internal analyst's track record and how does it compare to Citi's views?",
+    "keywords": ["internal", "analyst", "track record", "compare", "historical"]
+  },
+  {
+    "question": "Compare Citi's current recommendations with our historical positions",
+    "keywords": ["compare", "historical", "position", "recommendation"]
+  },
+  {
+    "question": "What are Citi's top investment ideas?",
+    "keywords": ["investment", "idea", "recommendation", "top"]
+  },
+  {
+    "question": "Summarize Citi's multi-asset strategy",
+    "keywords": ["multi-asset", "strategy", "allocation", "recommendation"]
+  },
+  {
+    "question": "",
+    "keywords": []
+  },
+  {
+    "question": "What specific duration recommendation does Citi provide for fixed income portfolios?",
+    "keywords": ["duration", "fixed income", "portfolio", "bond"]
+  },
+  {
+    "question": "Compare Citi's equity and fixed income recommendations, explain their asset allocation rationale, and discuss key risks",
+    "keywords": ["equity", "fixed income", "allocation", "risk", "compare"]
+  },
+  {
+    "question": "What are the key points from Citi's multi-asset report?",
+    "keywords": ["multi-asset", "key", "report", "citi"]
+  },
+  {
+    "question": "How do our internal views compare to Citi's equity recommendations?",
+    "keywords": ["internal", "compare", "equity", "recommendation", "view"]
+  }
+]
